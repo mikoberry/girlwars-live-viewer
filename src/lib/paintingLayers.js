@@ -48,13 +48,15 @@ export function findPaintingLayers(model, allModels) {
 export function paintingListIndex(allModels) {
   const companionIds = new Set()
   const mainIdFor = new Map()
+  const mergedBytes = new Map()
   for (const group of buildGroups(allModels).values()) {
     if (!group.main) continue
     for (const item of [group.back, ...group.fronts]) {
       if (!item) continue
       companionIds.add(item.id)
       mainIdFor.set(item.id, group.main.id)
+      mergedBytes.set(group.main.id, (mergedBytes.get(group.main.id) || 0) + (item.bytes || 0))
     }
   }
-  return { companionIds, mainIdFor }
+  return { companionIds, mainIdFor, mergedBytes }
 }
