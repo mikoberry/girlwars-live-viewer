@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.local
+
+# 编辑器/助手工具写入的本地数据（含对话记忆），不属于项目
+.workbuddy/
+
+# 本地发布状态（增量计划与版本信息）
+.deploy-ids.json
+.deploy-release.json
+
+# 构建 / 验证产物
+dist-verify/
+
+# 本地测试残留（调试脚本里带本机 Chrome 路径）
+.tmp-*
+
+# 本地文档，不入库（文件保留在工作区）
+docs/
+
+# Wrangler 本地登录态
+.wrangler/
+
+# 由 npm run build 从资源目录扫描生成，不入库
+public/models.json

@@ -1,0 +1,28 @@
+{
+  "name": "girlwars-live-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "少女战争 Live2D / Spine 立绘在线查看器",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/build-manifest.mjs && vite build",
+    "build:only": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "model:list": "node scripts/build-manifest.mjs",
+    "deploy:status": "node scripts/deploy-cf.mjs status",
+    "deploy:plan": "node scripts/deploy-cf.mjs next",
+    "deploy:build": "node scripts/build-cf.mjs"
+  },
+  "dependencies": {
+    "mp4-muxer": "^5.2.2",
+    "pixi-live2d-display": "0.4.0",
+    "pixi.js": "6.5.10",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.14"
+  }
+}
